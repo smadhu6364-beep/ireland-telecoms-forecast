@@ -1,0 +1,50 @@
+{
+  "mobile_subs_ex_mbb_m2m": {
+    "method": "drift",
+    "rmse_pct_h1": 0.0027149565543935755
+  },
+  "bb_fixed_total": {
+    "method": "arima",
+    "rmse_pct_h1": 0.006289506283245647
+  },
+  "fttp_share": {
+    "method": "drift",
+    "rmse_pct_h1": 0.008368403212708408,
+    "method_used": "holt_damped"
+  },
+  "mob_share_vodafone": {
+    "method": "drift",
+    "rmse_pct_h1": 0.0053884631939262245
+  },
+  "mob_share_three": {
+    "method": "holt_damped",
+    "rmse_pct_h1": 0.00512562435521668
+  },
+  "mob_share_eir": {
+    "method": "arima",
+    "rmse_pct_h1": 0.0038881955436085164
+  },
+  "bb_share_eir": {
+    "method": "naive",
+    "rmse_pct_h1": 0.010478574620388917
+  },
+  "bb_share_vodafone": {
+    "method": "naive",
+    "rmse_pct_h1": 0.006204184000397075
+  },
+  "bb_share_virgin": {
+    "method": "drift",
+    "rmse_pct_h1": 0.0053956759418186135
+  },
+  "bb_share_sky": {
+    "method": "naive",
+    "rmse_pct_h1": 0.008508553420838245
+  },
+  "fttp_logistic": {
+    "K": 0.8107951494420315,
+    "r": 0.12262608609226747,
+    "t0": 28.731415838766612,
+    "t_last": 40,
+    "first_quarter": "2016Q3"
+  }
+}

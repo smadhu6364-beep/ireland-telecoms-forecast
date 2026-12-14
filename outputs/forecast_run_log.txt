@@ -1,0 +1,146 @@
+
+FTTP share, 5-8 quarter-ahead backtest:
+              MAPE_h5_8  bias_pp  n_points
+method                                   
+holt_damped      4.766   -1.074        52
+arima            5.960   -1.637        52
+drift            6.491   -2.630        52
+gompertz         9.539   -4.559        52
+logistic        18.583   -8.849        52
+naive           31.268  -15.057        52
+snaive          38.166  -18.272        52
+                series               method    MAPE         MAE  MAPE_h1  n_points  rank
+        bb_fixed_total                arima  0.7215  12742.3511   0.3552        26     1
+        bb_fixed_total                drift  0.7873  13923.3385   0.3922        26     2
+        bb_fixed_total          holt_damped  0.7927  14002.0929   0.3612        26     3
+        bb_fixed_total driver_per_household  0.8595  15169.5061   0.3834        26     4
+        bb_fixed_total                naive  2.0624  36449.2000   0.8421        26     5
+        bb_fixed_total               snaive  3.4736  61321.2000   3.2811        26     6
+          bb_share_eir                naive  1.3810      0.0039   0.9283        26     1
+          bb_share_eir                drift  1.5724      0.0044   0.9192        26     2
+          bb_share_eir          holt_damped  1.6144      0.0045   0.9343        26     3
+          bb_share_eir               snaive  1.6276      0.0046   1.4175        26     4
+          bb_share_eir                arima  1.9687      0.0055   1.1116        26     5
+          bb_share_sky                naive  0.9932      0.0016   0.7743        26     1
+          bb_share_sky          holt_damped  1.0344      0.0016   0.7436        26     2
+          bb_share_sky               snaive  1.3498      0.0021   1.3618        26     3
+          bb_share_sky                drift  1.5357      0.0024   0.6456        26     4
+          bb_share_sky                arima  1.6607      0.0026   0.8103        26     5
+       bb_share_virgin                drift  0.7257      0.0015   0.4543        26     1
+       bb_share_virgin                arima  1.3231      0.0027   0.5556        26     2
+       bb_share_virgin          holt_damped  1.4445      0.0029   0.5386        26     3
+       bb_share_virgin                naive  3.8390      0.0077   1.5396        26     4
+       bb_share_virgin               snaive  6.3408      0.0127   5.9627        26     5
+     bb_share_vodafone                naive  0.5572      0.0012   0.4744        26     1
+     bb_share_vodafone          holt_damped  0.7611      0.0016   0.4699        26     2
+     bb_share_vodafone                arima  0.8085      0.0017   0.4325        26     3
+     bb_share_vodafone                drift  0.8989      0.0019   0.4624        26     4
+     bb_share_vodafone               snaive  1.2178      0.0025   1.7549        26     5
+            fttp_share                drift  1.4726      0.0089   0.5459        26     1
+            fttp_share          holt_damped  1.4990      0.0089   0.6593        26     2
+            fttp_share                arima  1.6136      0.0097   0.7739        26     3
+            fttp_share             logistic  2.7772      0.0162   2.0078        26     4
+            fttp_share             gompertz  3.8417      0.0227   3.5160        26     5
+            fttp_share                naive  8.0217      0.0480   3.6768        26     6
+            fttp_share               snaive 14.7374      0.0871  15.7125        26     7
+         mob_share_eir                arima  0.4720      0.0012   0.3202        26     1
+         mob_share_eir          holt_damped  0.5122      0.0013   0.2947        26     2
+         mob_share_eir                drift  0.8808      0.0022   0.4909        26     3
+         mob_share_eir                naive  1.2185      0.0030   0.4903        26     4
+         mob_share_eir               snaive  2.1551      0.0053   2.2323        26     5
+       mob_share_three          holt_damped  0.5545      0.0015   0.4472        26     1
+       mob_share_three                arima  0.5832      0.0016   0.4379        26     2
+       mob_share_three                drift  0.7801      0.0022   0.4798        26     3
+       mob_share_three                naive  0.9384      0.0026   0.4647        26     4
+       mob_share_three               snaive  1.7353      0.0048   1.8828        26     5
+    mob_share_vodafone                drift  0.7600      0.0024   0.4542        26     1
+    mob_share_vodafone                arima  1.0709      0.0034   0.5507        26     2
+    mob_share_vodafone          holt_damped  1.1809      0.0038   0.5834        26     3
+    mob_share_vodafone                naive  1.9140      0.0061   0.8355        26     4
+    mob_share_vodafone               snaive  2.9663      0.0095   2.6999        26     5
+mobile_subs_ex_mbb_m2m                drift  0.2723  16605.9183   0.2021        26     1
+mobile_subs_ex_mbb_m2m                arima  0.3655  22171.6483   0.2712        26     2
+mobile_subs_ex_mbb_m2m          holt_damped  0.4799  29197.2735   0.2926        26     3
+mobile_subs_ex_mbb_m2m                naive  1.4831  90347.8846   0.6496        26     4
+mobile_subs_ex_mbb_m2m               snaive  2.6269 159654.7692   2.6544        26     5
+{
+ "mobile_subs_ex_mbb_m2m": {
+  "method": "drift",
+  "rmse_pct_h1": 0.0027149565543935755
+ },
+ "bb_fixed_total": {
+  "method": "arima",
+  "rmse_pct_h1": 0.006289506283245647
+ },
+ "fttp_share": {
+  "method": "drift",
+  "rmse_pct_h1": 0.008368403212708408,
+  "method_used": "holt_damped"
+ },
+ "mob_share_vodafone": {
+  "method": "drift",
+  "rmse_pct_h1": 0.0053884631939262245
+ },
+ "mob_share_three": {
+  "method": "holt_damped",
+  "rmse_pct_h1": 0.00512562435521668
+ },
+ "mob_share_eir": {
+  "method": "arima",
+  "rmse_pct_h1": 0.0038881955436085164
+ },
+ "bb_share_eir": {
+  "method": "naive",
+  "rmse_pct_h1": 0.010478574620388917
+ },
+ "bb_share_vodafone": {
+  "method": "naive",
+  "rmse_pct_h1": 0.006204184000397075
+ },
+ "bb_share_virgin": {
+  "method": "drift",
+  "rmse_pct_h1": 0.0053956759418186135
+ },
+ "bb_share_sky": {
+  "method": "naive",
+  "rmse_pct_h1": 0.008508553420838245
+ },
+ "fttp_logistic": {
+  "K": 0.8107951494420315,
+  "r": 0.12262608609226747,
+  "t0": 28.731415838766612,
+  "t_last": 40,
+  "first_quarter": "2016Q3"
+ }
+}
+                series quarter                                 method          low         base         high
+mobile_subs_ex_mbb_m2m  2026Q4                                  drift 6212674.8929 6234340.1250 6256005.3571
+mobile_subs_ex_mbb_m2m  2027Q4                                  drift 6342108.3079 6391776.6250 6441444.9421
+mobile_subs_ex_mbb_m2m  2029Q4                                  drift 6622616.5708 6706649.6250 6790682.6792
+        bb_fixed_total  2026Q4                                  arima 1798138.3487 1812731.8700 1827325.3913
+        bb_fixed_total  2027Q4                                  arima 1825138.4132 1858596.1500 1892053.8868
+        bb_fixed_total  2029Q4                                  arima 1893713.1498 1950324.7100 2006936.2702
+            fttp_share  2026Q4 holt_damped (low=logistic, high=drift)       0.6634       0.6755       0.6764
+            fttp_share  2027Q4 holt_damped (low=logistic, high=drift)       0.7137       0.7570       0.7613
+            fttp_share  2029Q4 holt_damped (low=logistic, high=drift)       0.7715       0.9151       0.9311
+    mob_share_vodafone  2026Q4                                  drift       0.3084       0.3105       0.3127
+    mob_share_vodafone  2027Q4                                  drift       0.2957       0.3004       0.3050
+    mob_share_vodafone  2029Q4                                  drift       0.2731       0.2800       0.2870
+       mob_share_three  2026Q4                            holt_damped       0.2743       0.2761       0.2779
+       mob_share_three  2027Q4                            holt_damped       0.2680       0.2720       0.2760
+       mob_share_three  2029Q4                            holt_damped       0.2578       0.2641       0.2703
+         mob_share_eir  2026Q4                                  arima       0.2500       0.2513       0.2525
+         mob_share_eir  2027Q4                                  arima       0.2524       0.2552       0.2581
+         mob_share_eir  2029Q4                                  arima       0.2584       0.2632       0.2679
+          bb_share_eir  2026Q4                                  naive       0.2822       0.2861       0.2899
+          bb_share_eir  2027Q4                                  naive       0.2775       0.2861       0.2946
+          bb_share_eir  2029Q4                                  naive       0.2722       0.2861       0.2999
+     bb_share_vodafone  2026Q4                                  naive       0.2057       0.2073       0.2089
+     bb_share_vodafone  2027Q4                                  naive       0.2036       0.2073       0.2110
+     bb_share_vodafone  2029Q4                                  naive       0.2014       0.2073       0.2132
+       bb_share_virgin  2026Q4                                  drift       0.1877       0.1890       0.1903
+       bb_share_virgin  2027Q4                                  drift       0.1738       0.1765       0.1793
+       bb_share_virgin  2029Q4                                  drift       0.1478       0.1516       0.1554
+          bb_share_sky  2026Q4                                  naive       0.1542       0.1559       0.1576
+          bb_share_sky  2027Q4                                  naive       0.1521       0.1559       0.1597
+          bb_share_sky  2029Q4                                  naive       0.1498       0.1559       0.1621

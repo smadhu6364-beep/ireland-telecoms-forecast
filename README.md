@@ -58,7 +58,7 @@ Run it with `bash run_all.sh` (Python 3.11; `pip install -r requirements.txt`).
 | logistic | 18.58 | -8.85 |
 | naive | 31.27 | -15.06 |
 
-I expected the S-curve to win, because technology adoption is usually logistic. **It did not.** Fitted on shorter histories, it kept placing the ceiling too low and under-forecast by about 9pp. So FTTP share uses **damped Holt as the base**: it is best at 5-8 quarters and within 0.03pp MAPE of drift at 1-4 quarters. The **logistic is the Low case** (fitted ceiling K = 81%) and **drift is the High case** (capped at 100%).
+Technology adoption is often modelled as an S-curve (logistic), so it was the obvious candidate. **The backtest did not support it.** Fitted on shorter histories, it kept placing the ceiling too low and under-forecast by about 9pp. So FTTP share uses **damped Holt as the base**: it is best at 5-8 quarters and within 0.03pp MAPE of drift at 1-4 quarters. The **logistic is the Low case** (fitted ceiling K = 81%) and **drift is the High case** (capped at 100%).
 
 ### What the evidence says about method choice
 
